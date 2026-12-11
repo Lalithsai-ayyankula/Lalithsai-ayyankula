@@ -1,133 +1,152 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:164E63,100:00C6FF&height=230&section=header&text=Ayyankula%20Lalith%20Sai%20Kumar&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%7C%20Agentic%20AI%20%7C%20LLM%20Systems%20%7C%20Applied%20Research&descAlignY=55&descSize=16" width="100%" alt="Profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D19,45:102B46,100:075985&height=220&section=header&text=Ayyankula%20Lalith%20Sai%20Kumar&fontSize=38&fontColor=F1F5F9&fontAlignY=40&desc=AI%20ENGINEER%20%20%2F%20%20LLM%20SYSTEMS%20%20%2F%20%20APPLIED%20RESEARCH&descSize=15&descAlignY=65" width="100%" alt="Ayyankula Lalith Sai Kumar — AI engineering portfolio"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=850&height=50&lines=Building+Reliable+Agentic+AI+Systems;LLM+Routing+%7C+Evaluation+%7C+Observability;From+Research+to+Real-World+AI+Applications;Engineering+AI+Beyond+the+Demo" alt="Engineering focus"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&height=48&lines=Engineering+intelligent+systems+that+work.;Agentic+AI+%2F+LLM+Infrastructure+%2F+Evaluation;From+applied+research+to+reliable+software." alt="Engineering focus"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white)](https://lalithsaiai.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ayyankulaa-lalith-sai-64957b292)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saiayyankulaa@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lalithsai-ayyankula)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0B2440?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://lalithsaiai.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0B2440?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://linkedin.com/in/ayyankulaa-lalith-sai-64957b292) [![Email](https://img.shields.io/badge/CONTACT-0B2440?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:saiayyankulaa@gmail.com) [![Repositories](https://img.shields.io/badge/REPOSITORIES-0B2440?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/Lalithsai-ayyankula?tab=repositories)
 
-![Open to work](https://img.shields.io/badge/OPEN_TO_WORK-AI%20%2F%20ML%20Engineering-22C55E?style=flat-square&labelColor=0B1120)
-![Profile views](https://komarev.com/ghpvc/?username=Lalithsai-ayyankula&color=0891b2&style=flat-square&label=PROFILE+VIEWS)
+**Open to AI Engineering · ML Engineering · Generative AI opportunities**
+
+<sub>India &nbsp; / &nbsp; B.Tech CSE (AI & ML), 2027 &nbsp; / &nbsp; Research experience at IIIT Hyderabad</sub>
 
 </div>
 
-## About Me
+---
 
-I'm a final-year B.Tech Computer Science (AI & ML) student and aspiring AI Engineer with research experience at the Language Technologies Research Centre (LTRC), IIIT Hyderabad.
+## 01 / Engineering profile
 
-I build AI systems that go beyond model predictions — combining intelligent orchestration, reliable APIs, automated evaluation, observability, and intuitive user interfaces. My work spans agentic software engineering, LLM infrastructure, document intelligence, speech processing, and computer vision.
+I am a final-year Computer Science (AI & ML) student building intelligent software at the intersection of **agentic AI, LLM infrastructure and applied machine learning**. My research experience at IIIT Hyderabad's LTRC complements my hands-on work in AI orchestration, automated evaluation, observability and full-stack development.
 
-```yaml
-focus:
-  - Agentic AI and multi-agent workflows
-  - LLM routing, evaluation and observability
-  - Retrieval-augmented generation and tool calling
-  - Applied machine learning and speech research
-  - Reliable full-stack AI applications
-education: B.Tech CSE (AI & ML), KIET Group of Institutions
-research_experience: LTRC, IIIT Hyderabad
-graduation: 2027
-location: India
-open_to: AI Engineer, ML Engineer, Generative AI Engineer, AI Research roles
-```
+> I build systems with explicit failure boundaries, measurable performance and interfaces that make AI useful in real workflows.
 
-> My engineering philosophy: Build AI that is measurable, reliable, and useful — not just impressive in a demo.
+<table width="100%">
+<tr><td width="50%" valign="top">
 
-## Engineering Highlights
+**What I build**
+
+- Agentic software engineering workflows
+- Cost-aware LLM routing and tool calling
+- Document intelligence applications
+- Speech and computer vision systems
+
+</td><td width="50%" valign="top">
+
+**How I engineer**
+
+- Evaluation-driven development
+- Typed APIs and reliable integrations
+- Security checks and human oversight
+- Observability and reproducible experiments
+
+</td></tr>
+</table>
 
 <div align="center">
 
-| **144** | **46/48** | **~30%** | **Top 1 / 260** |
-|:---:|:---:|:---:|:---:|
-| Live LLM evaluations | Auto-routing tasks passed | Lower estimated cost vs. strongest-model baseline | College CRT performance |
+### Selected results
+
+<table width="100%"><tr>
+<td align="center" width="25%"><h2>144</h2><sub>LIVE LLM EVALUATIONS</sub></td>
+<td align="center" width="25%"><h2>46/48</h2><sub>AUTO-ROUTING PASSES</sub></td>
+<td align="center" width="25%"><h2>~30%</h2><sub>LOWER EST. COST</sub></td>
+<td align="center" width="25%"><h2>1 / 260</h2><sub>CRT RANK</sub></td>
+</tr></table>
+
+<sub>LLM results are from the AI Gateway benchmark on Groq across three routing policies, compared with the strongest-model baseline (44/48 passes).</sub>
 
 </div>
 
-*LLM metrics are from my AI Gateway benchmark on Groq across three routing policies; they describe that evaluation, not general model performance.*
-
-## Featured Projects
-
-### 01 — AgentForge
-**Agentic AI Software Engineering Platform**
-
-An AI-assisted software engineering system designed around controlled repository workflows, execution routing, validation, budget-aware model access, and human review.
-
-- Designed a mission-oriented interface for inspecting execution and review workflows.
-- Integrated a controlled coding workflow with security and functional validation gates.
-- Verified a budgeted live coding request through Groq: the generated patch passed Bandit and a protected pagination check.
-- Prepared a v1.0.0 release candidate with reproducible setup, architecture documentation, security guidance, and sanitized benchmark evidence.
-
-`Agentic AI` `Software Engineering` `LLM Orchestration` `Security Validation` `Human-in-the-loop`
-
 ---
 
-### 02 — AI Gateway
-**Intelligent LLM Routing, Observability & Agent Evaluation**
+## 02 / Selected engineering work
 
-A gateway that selects language models based on task complexity and provides visibility into cost, latency, reliability, and agent behavior.
+<table width="100%">
+<tr><td colspan="2" valign="top">
 
-- Implemented complexity-based routing, response caching, retries, and provider fallback.
-- Built a React dashboard for routing decisions, token usage, latency, and estimated costs.
-- Developed tool-calling agents and deterministic evaluation for final answers, tool selection, and tool outputs.
-- Ran 144 live evaluations: auto-routing passed 46/48 tasks versus 44/48 for the strongest-model baseline, at approximately 30% lower estimated cost.
+<img src="https://img.shields.io/badge/01-FLAGSHIP_PROJECT-0369A1?style=flat-square" alt="Flagship project"/> <img src="https://img.shields.io/badge/STATUS-v1.0.0_RELEASE_CANDIDATE-334155?style=flat-square" alt="Release candidate"/>
 
-`Python` `FastAPI` `React` `TypeScript` `SQLite` `Docker` `Groq`
+### AgentForge
+**Agentic AI software engineering platform**
 
----
+A controlled repository workflow for AI-assisted code changes, combining mission execution, routing, budget controls, validation gates and human review. A live Groq coding trial generated a patch that passed Bandit and a protected pagination check. The release candidate includes reproducible setup, security documentation and sanitized benchmark evidence.
 
-### 03 — AP Invoice Exception Assistant
-**Enterprise Document Intelligence & Exception Detection**
+`Agentic AI` `LLM orchestration` `Security validation` `Human-in-the-loop`
 
-An intelligent accounts-payable review assistant that extracts invoice data and identifies discrepancies against purchase orders.
+</td></tr>
+<tr><td width="50%" valign="top">
 
-- Implemented PDF extraction with OCR fallback and structured validation.
-- Built deterministic checks for pricing, quantity, tax, currency, missing purchase orders, and totals.
-- Developed SKU-first matching with description similarity fallback.
-- Created a reviewer interface with evidence inspection, configurable tolerances, and a chat assistant.
-- Verified 11 passing backend tests and a successful frontend build.
+<sub>02 / LLM INFRASTRUCTURE</sub>
 
-`FastAPI` `Pydantic` `PyMuPDF` `OCR` `React` `TypeScript` `Tailwind CSS`
+### AI Gateway
+**Intelligent routing, observability & evaluation**
 
----
+Complexity-based model routing with caching, retries, fallback and a React observability dashboard. Deterministic tool-calling evaluation across three routing policies.
 
-### 04 — Native Language Identification Using HuBERT
-**Applied Speech AI Research**
+**Result:** 46/48 passes vs. 44/48 baseline, at ~30% lower estimated cost.
 
-Explores how pretrained speech representations can identify the native language of Indian English speakers.
+`Python` `FastAPI` `React` `Docker`
 
-- Compared MFCC-based baselines against HuBERT representations using IndicAccentDb.
-- Investigated layer-wise embeddings, word-level versus sentence-level features, and adult-to-child generalization.
-- Explored logistic regression and CNN classifiers for speech classification.
+</td><td width="50%" valign="top">
 
-`HuBERT` `PyTorch` `Scikit-learn` `MFCC` `Speech Representation Learning`
+<sub>03 / DOCUMENT INTELLIGENCE</sub>
 
----
+### AP Invoice Exception Assistant
+**Intelligent accounts-payable review**
+
+PDF extraction with OCR fallback, SKU-first matching, deterministic discrepancy checks and an evidence-backed reviewer interface.
+
+**Validation:** 11 backend tests passed; frontend build successful.
+
+`FastAPI` `PyMuPDF` `Pydantic` `TypeScript`
+
+</td></tr>
+<tr><td width="50%" valign="top">
+
+<sub>04 / APPLIED RESEARCH</sub>
+
+### Native Language Identification
+**Speech representation learning with HuBERT**
+
+Compared MFCC baselines and HuBERT embeddings on IndicAccentDb; explored representation depth, word and sentence features, and adult-to-child generalization.
+
+`HuBERT` `PyTorch` `Scikit-learn`
+
+</td><td width="50%" valign="top">
+
+<sub>05 / MULTIMODAL AI</sub>
+
+### Automatic Dubbing System
+**Multilingual video processing pipeline**
+
+A four-stage pipeline integrating speech recognition, translation, speech synthesis and lip synchronization for educational video dubbing.
+
+`Whisper` `mT5` `Coqui TTS` `Wav2Lip`
+
+</td></tr>
+</table>
 
 <details>
-<summary><b>Explore more AI projects</b></summary>
+<summary><b>More projects & experiments</b></summary>
 
-<br/>
-
-| Project | Description | Technologies |
-|:---|:---|:---|
-| Automatic Dubbing System | Multistage pipeline for multilingual video dubbing | Whisper, mT5, Coqui TTS, Wav2Lip |
-| Face Recognition Attendance | Camera-based attendance tracking with role-based workflows | OpenCV, FaceNet, Flask, MongoDB |
-| Speech Enhancement | Exploration of speech denoising and perceptual quality evaluation | MetricGAN+, Demucs, PESQ, STOI |
-| YouTube Smart Study Assistant | Transcript processing, summarization, question generation, and doubt resolution | Python, NLP, yt-dlp |
-| Air Quality Monitor | Vision-based vehicle-density and smog estimation prototype | YOLO, OpenCV, Streamlit |
+| Project | Focus |
+|:---|:---|
+| Face Recognition Attendance | OpenCV, FaceNet, Flask, MongoDB; role-based attendance workflows |
+| Speech Enhancement | MetricGAN+, Demucs; PESQ and STOI evaluation |
+| YouTube Smart Study Assistant | Transcript extraction, summarization, question generation and doubt resolution |
+| Air Quality Monitor | YOLO and OpenCV for vehicle-density and smog estimation |
 
 </details>
 
 <div align="center">
 
-[**Explore my portfolio and project demos →**](https://lalithsaiai.vercel.app/) · [**View GitHub repositories →**](https://github.com/Lalithsai-ayyankula?tab=repositories)
+[**Explore project demos ↗**](https://lalithsaiai.vercel.app/) &nbsp; · &nbsp; [**Browse all repositories ↗**](https://github.com/Lalithsai-ayyankula?tab=repositories)
 
 </div>
 
-## Technical Stack
+---
+
+## 03 / Technical expertise
 
 <div align="center">
 
@@ -150,7 +169,9 @@ Explores how pretrained speech representations can identify the native language 
 | Databases | SQLite, PostgreSQL, MySQL, MongoDB |
 | Engineering & Cloud | Git, GitHub, Docker, Google Cloud, testing, CI/CD fundamentals, Kubernetes fundamentals |
 
-## Research & Experience
+---
+
+## 04 / Research & experience
 
 | Role | Organization | Focus |
 |:---|:---|:---|
@@ -160,7 +181,7 @@ Explores how pretrained speech representations can identify the native language 
 | Student Intern | Edunet Foundation | Industry 4.0 and AI |
 | AI/ML Virtual Intern | EduSkills / AICTE / Google for Developers | Supervised learning and ML workflows |
 
-## Achievements & Leadership
+## 05 / Achievements & leadership
 
 - **Top performer — 1st among 260 participants** in a 21-day college Campus Recruitment Training program.
 - **Research experience at IIIT Hyderabad's LTRC** in speech and language technologies.
@@ -169,27 +190,29 @@ Explores how pretrained speech representations can identify the native language 
 - **Team Lead:** Citizen Digital Summit Hackathon 2025.
 - **Participant:** Fusion AI Summit 2025.
 
-## Current Engineering Interests
+## 06 / Engineering interests
 
 - Reliable multi-agent systems with explicit execution boundaries and human oversight.
 - Cost-aware inference and measurable LLM performance.
 - Automated evaluation, regression testing and AI observability.
 - Retrieval and tool-augmented applications for real business workflows.
 
-## GitHub Activity
+---
+
+## 07 / GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats-one-chi-rx2ldlbqoo.vercel.app/api?username=Lalithsai-ayyankula&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="49%" alt="GitHub statistics"/>
-<img src="https://streak-stats.demolab.com?user=Lalithsai-ayyankula&theme=tokyonight&hide_border=true" width="49%" alt="Contribution streak"/>
+<img src="https://github-readme-stats-one-chi-rx2ldlbqoo.vercel.app/api?username=Lalithsai-ayyankula&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1&include_all_commits=true" width="49%" alt="GitHub statistics"/>
+<img src="https://streak-stats.demolab.com?user=Lalithsai-ayyankula&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1" width="49%" alt="Contribution streak"/>
 
-<img src="https://github-readme-stats-one-chi-rx2ldlbqoo.vercel.app/api/top-langs/?username=Lalithsai-ayyankula&layout=compact&theme=tokyonight&hide_border=true" width="38%" alt="Repository language distribution"/>
+<img src="https://github-readme-stats-one-chi-rx2ldlbqoo.vercel.app/api/top-langs/?username=Lalithsai-ayyankula&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1" width="38%" alt="Repository language distribution"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Lalithsai-ayyankula&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity graph"/>
 
 </div>
 
-## Let's Connect
+## 08 / Let’s connect
 
 <div align="center">
 
@@ -201,6 +224,6 @@ I'm open to AI/ML engineering opportunities, applied research, and collaboration
 
 **Research deeply. Engineer carefully. Build what matters.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:164E63,100:0B1120&height=110&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:075985,50:102B46,100:080D19&height=110&section=footer" width="100%" alt="Footer"/>
 
 </div>
