@@ -199,18 +199,25 @@ A four-stage pipeline integrating speech recognition, translation, speech synthe
 
 ---
 
-## 07 / GitHub activity
+
+## 07 / GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats-one-chi-rx2ldlbqoo.vercel.app/api?username=Lalithsai-ayyankula&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1&include_all_commits=true" width="49%" alt="GitHub statistics"/>
-<img src="https://streak-stats.demolab.com?user=Lalithsai-ayyankula&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1" width="49%" alt="Contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=Lalithsai-ayyankula&theme=tokyonight&hide_border=true&background=0B1220&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="70%" alt="GitHub contribution streak"/>
 
-<img src="https://github-readme-stats-one-chi-rx2ldlbqoo.vercel.app/api/top-langs/?username=Lalithsai-ayyankula&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1" width="38%" alt="Repository language distribution"/>
+<br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Lalithsai-ayyankula&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity graph"/>
+<a href="https://github.com/Lalithsai-ayyankula?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-0284C7?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1220"/>
+</a>
+
+<a href="https://github.com/Lalithsai-ayyankula">
+<img src="https://img.shields.io/badge/VIEW-CONTRIBUTIONS-0284C7?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1220"/>
+</a>
 
 </div>
+
 
 ## 08 / Let’s connect
 
